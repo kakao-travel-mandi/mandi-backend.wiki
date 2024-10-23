@@ -36,7 +36,7 @@ Elasticsearch의 경우 7.11 버전부터 라이선스가 변경되어 이후 �
 
 클러스터 구성을 위하여 4개의 VM을 준비한다.
 
-![image](https://github.com/user-attachments/assets/ee20e678-2c5d-4efe-96f1-8399cf7f83c5)
+![image](https://github.com/user-attachments/assets/251922c4-c675-4e2f-b892-a7180f962485)
 
 | Role | Description |
 | ---- | ----------- |
