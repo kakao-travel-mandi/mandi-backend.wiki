@@ -7,8 +7,6 @@
 
 * [x] Opensearch 설치 및 구성 방법 소개
 * [x] Opensearch 클러스터 구성 방법 소개
-* [ ] Opensearch dashboard 설치 및 구성 방법 소개
-* [ ] Opensearch 클러스터 운영 방안
 
 # OpenSearch 란?
 
